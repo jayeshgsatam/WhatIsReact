@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///D:/Pluralsight/React/WhatIsReact/WhatIsReact/myapp/node_modules/next/src/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-ssr']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}},
+    {"offset": {"line": 9, "column": 0}, "map": {"version":3,"sources":["file:///D:/Pluralsight/React/WhatIsReact/WhatIsReact/myapp/src/app/page.js"],"sourcesContent":["'use client';\nexport default function Home() {\n  \n  function ListItems() {\n\n    const ints = [11, 2, 3];\n    return (\n      <>\n        {\n          ints.map(id => {\n            return (\n              <li>{id}</li>\n            );\n          })\n        }\n      </>\n    );\n  }\n  \n  return (\n    <ul>\n      <ListItems />\n    </ul>\n  );\n}"],"names":["Home","ListItems","ints","map","id"],"mappings":";;;;;AAAA;;AACe,SAASA;IAEtB,SAASC;QAEP,MAAMC,OAAO;YAAC;YAAI;YAAG;SAAE;QACvB,qBACE;sBAEIA,KAAKC,GAAG,CAACC,CAAAA;gBACP,qBACE,8OAAC;8BAAIA;;;;;;YAET;;;;;;IAIR;IAEA,qBACE,8OAAC;kBACC,cAAA,8OAACH;;;;;;;;;;AAGP"}}]
+}
